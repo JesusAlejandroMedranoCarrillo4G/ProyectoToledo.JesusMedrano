@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.5 - Presupuesto Pintura</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <a href="../index.html" class="btn-volver">🏠 Inicio</a>
+        <h1>🎨 Presupuesto Pintura</h1>
+        <p class="description">Pinturas "La brocha gorda" - Genera presupuestos por m²</p>
+        
+        <div class="form-group">
+            <label for="metros">Metros cuadrados a pintar:</label>
+            <input type="number" id="metros" placeholder="Ej: 50" step="0.01">
+        </div>
+        
+        <div class="form-group">
+            <label for="costoM2">Costo por m² ($):</label>
+            <input type="number" id="costoM2" placeholder="Ej: 35" step="0.01" value="35">
+        </div>
+        
+        <button onclick="calcular()">Generar Presupuesto</button>
+        
+        <div id="resultado" class="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

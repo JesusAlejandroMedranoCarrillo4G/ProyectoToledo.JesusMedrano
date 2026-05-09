@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.1 - Área de un Triángulo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <a href="../index.html" class="btn-volver">🏠 Inicio</a>
+        <h1>📐 Área de un Triángulo</h1>
+        <p class="description">Calcula el área de un triángulo usando la fórmula: A = (base × altura) / 2</p>
+        
+        <div class="form-group">
+            <label for="base">Base:</label>
+            <input type="number" id="base" placeholder="Ingresa la base" step="0.01">
+        </div>
+        
+        <div class="form-group">
+            <label for="altura">Altura:</label>
+            <input type="number" id="altura" placeholder="Ingresa la altura" step="0.01">
+        </div>
+        
+        <button onclick="calcular()">Calcular Área</button>
+        
+        <div id="resultado" class="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

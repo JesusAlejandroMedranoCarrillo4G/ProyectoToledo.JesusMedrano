@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.6 - Hipotenusa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <a href="../index.html" class="btn-volver">🏠 Inicio</a>
+        <h1>📏 Teorema de Pitágoras</h1>
+        <p class="description">Calcula la hipotenusa: C² = A² + B²</p>
+        
+        <div class="form-group">
+            <label for="catetoA">Cateto A:</label>
+            <input type="number" id="catetoA" placeholder="Ingresa el cateto A" step="0.01">
+        </div>
+        
+        <div class="form-group">
+            <label for="catetoB">Cateto B:</label>
+            <input type="number" id="catetoB" placeholder="Ingresa el cateto B" step="0.01">
+        </div>
+        
+        <button onclick="calcular()">Calcular Hipotenusa</button>
+        
+        <div id="resultado" class="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
